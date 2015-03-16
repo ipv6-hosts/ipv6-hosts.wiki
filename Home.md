@@ -27,20 +27,19 @@ http://code.google.com/p/ipv6-hosts/source/browse/hosts.sjc
 
 
 
-這麼好用的東西還不+1？！——><g:plusone size="tall" href="http://code.google.com/p/ipv6-hosts/"></g:plusone><——If this project is useful for you～～
+這麼好用的東西還不+1？！——><——If this project is useful for you～～
 
 
-=== 收录原则 ===
+### 收录原则
 满足下述任意两点即符合本项目组收录条件：
 1、对提高个人素养有重要意义；
 2、网站走在科技前沿；
 3、只有白名单内的 DNS 才能解析出 AAAA 记录。
 
-=== 友情提醒 ===
+### 友情提醒
 1、实名制是 IP 分配的基本要求，您在 IPv6 网络中的活动同样受监控与制约；
 2、常怀感恩之心，切勿滥用免费资源。
 
 歡迎合作完善本文檔，請聯繫VersusClyne小朋友
 
 PS:不准吐槽logo 我是彼爾德的腦殘粉
-
